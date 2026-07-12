@@ -37,14 +37,14 @@ export default function Gallery() {
   );
 
   return (
-    <section id="gallery" className="bg-cream py-24 md:py-32">
+    <section id="gallery" className="bg-cream py-14 sm:py-20 md:py-32">
       <div className="max-w-content mx-auto px-6 md:px-10">
         <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewportOnce}
           variants={staggerItem}
-          className="text-center max-w-2xl mx-auto mb-10"
+          className="text-center max-w-2xl mx-auto mb-8 sm:mb-10"
         >
           <p className="section-subtitle mb-3">Portfolio</p>
           <h2 className="section-title mb-4">Nos créations</h2>

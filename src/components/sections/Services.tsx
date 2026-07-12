@@ -43,14 +43,14 @@ const SERVICES = [
 
 export default function Services() {
   return (
-    <section id="services" className="bg-white py-24 md:py-32">
+    <section id="services" className="bg-white py-14 sm:py-20 md:py-32">
       <div className="max-w-content mx-auto px-6 md:px-10">
         <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewportOnce}
           variants={staggerItem}
-          className="text-center max-w-2xl mx-auto mb-16"
+          className="text-center max-w-2xl mx-auto mb-8 sm:mb-12 md:mb-16"
         >
           <p className="section-subtitle mb-3">Ce que nous offrons</p>
           <h2 className="section-title mb-4">Nos domaines d&apos;expertise</h2>

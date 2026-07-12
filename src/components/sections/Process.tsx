@@ -39,14 +39,14 @@ export default function Process() {
   const lineHeight = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
 
   return (
-    <section id="process" className="bg-white py-24 md:py-32">
+    <section id="process" className="bg-white py-14 sm:py-20 md:py-32">
       <div className="max-w-content mx-auto px-6 md:px-10">
         <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewportOnce}
           variants={staggerItem}
-          className="text-center max-w-2xl mx-auto mb-20"
+          className="text-center max-w-2xl mx-auto mb-10 sm:mb-14 md:mb-20"
         >
           <p className="section-subtitle mb-3">Notre méthode</p>
           <h2 className="section-title">Comment ça se passe ?</h2>

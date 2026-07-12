@@ -9,7 +9,7 @@ const LINKS = [
 export default function Footer() {
   return (
     <footer className="bg-dark text-cream">
-      <div className="max-w-content mx-auto px-6 md:px-10 py-16 grid gap-12 md:grid-cols-3">
+      <div className="max-w-content mx-auto px-6 md:px-10 py-12 md:py-16 grid gap-10 md:gap-12 md:grid-cols-3">
         <div>
           <Logo variant="light" />
           <p className="mt-4 font-body text-sm tracking-widest uppercase text-cream/60">

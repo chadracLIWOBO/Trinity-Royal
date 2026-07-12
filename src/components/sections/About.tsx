@@ -7,8 +7,8 @@ import { fadeUp, viewportOnce } from "@/lib/animations";
 
 export default function About() {
   return (
-    <section id="about" className="bg-cream py-24 md:py-32">
-      <div className="max-w-content mx-auto px-6 md:px-10 grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+    <section id="about" className="bg-cream py-14 sm:py-20 md:py-32">
+      <div className="max-w-content mx-auto px-6 md:px-10 grid md:grid-cols-2 gap-8 md:gap-20 items-center">
         <motion.div
           initial="hidden"
           whileInView="visible"

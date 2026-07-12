@@ -36,8 +36,8 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="bg-navy text-cream py-24 md:py-32">
-      <div className="max-w-content mx-auto px-6 md:px-10 grid lg:grid-cols-2 gap-16">
+    <section id="contact" className="bg-navy text-cream py-14 sm:py-20 md:py-32">
+      <div className="max-w-content mx-auto px-6 md:px-10 grid lg:grid-cols-2 gap-10 lg:gap-16">
         <motion.div
           initial="hidden"
           whileInView="visible"
